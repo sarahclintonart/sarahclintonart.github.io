@@ -236,3 +236,13 @@ footer.site .copy { font-size: 13px; }
 }
 .event.text-only .no-image { background: #d75b41; opacity: 1; }
 .product .note { display: block; font-style: italic; color: var(--accent); font-size: 13.5px; margin: 2px 0 6px; }
+.card-extra { display: inline-block; margin-top: 8px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+.card-extra:hover { color: var(--ink); }
+.aa-shop { padding: 0 6vw 10vh; }
+.shop-intro { color: var(--muted2); margin-bottom: 3vh; }
+.shop-note { margin-top: 6vh; font-family: var(--display); font-size: 22px; font-style: italic; }
+.shop-note a { color: var(--accent); border-bottom: 1px solid currentColor; }
+/* Rotating pictures on commission cards */
+.offer-img.rotate { position: relative; }
+.offer-img.rotate img { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s ease; }
+.offer-img.rotate img.is-on { opacity: 1; }
