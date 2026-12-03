@@ -242,3 +242,18 @@ footer.site .copy { font-size: 13px; }
 .shop-intro { color: var(--muted2); margin-bottom: 3vh; }
 .shop-note { margin-top: 6vh; font-family: var(--display); font-size: 22px; font-style: italic; }
 .shop-note a { color: var(--accent); border-bottom: 1px solid currentColor; }
+/* Rotating pictures on commission cards */
+.offer-img.rotate { position: relative; }
+.offer-img.rotate img { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s ease; }
+.offer-img.rotate img.is-on { opacity: 1; }
+/* Newsletter signup (above footer) */
+.nl-signup { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px; margin: 8vh 6vw 0; padding: 40px 0; border-top: 1px solid var(--rule); }
+.nl-signup .eyebrow { margin-bottom: 6px; }
+.nl-signup h2 { font-family: var(--display); font-weight: 400; font-size: 32px; line-height: 1.15; margin: 0 0 6px; }
+.nl-signup p { color: var(--muted2); font-size: 15.5px; }
+.nl-form { display: flex; gap: 10px; flex: 0 1 460px; }
+.nl-form input { flex: 1; min-width: 0; padding: 13px 16px; border: 1px solid var(--rule); background: #fff; font: inherit; font-size: 15px; }
+.nl-form input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (max-width: 860px) { .nl-signup h2 { font-size: 26px; } .nl-form { flex-basis: 100%; } }
+@media (max-width: 860px) { .nl-form { flex-wrap: wrap; } .nl-form input { flex: 1 1 100%; } .nl-form .btn { width: 100%; text-align: center; } }
