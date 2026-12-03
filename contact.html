@@ -44,7 +44,7 @@
     <div class="newsletter">
       <h2>Stay in touch</h2>
       <p>My newsletter comes out 4-6 times a year with show invites and news from the studio</p>
-      <form id="news-form" class="form">
+      <form id="news-form" class="form" action="https://sarahclintonart.substack.com/subscribe" method="get" target="_blank" rel="noopener" data-goatcounter-click="newsletter-signup">
         <p class="label">Join my mailing list</p>
         <label>Email*<input name="email" type="email" required autocomplete="email"></label>
         <label class="check"><input name="ok" type="checkbox" required> I want to subscribe to your mailing list.</label>
@@ -69,10 +69,6 @@
     const name = (f.first.value + ' ' + f.last.value).trim();
     const body = f.message.value + '\n\n' + name + '\n' + f.email.value;
     location.href = 'mailto:' + TO + '?subject=' + encodeURIComponent('Website message' + (name ? ' from ' + name : '')) + '&body=' + encodeURIComponent(body);
-  });
-  document.getElementById('news-form').addEventListener('submit', ev => {
-    ev.preventDefault(); const f = ev.target;
-    location.href = 'mailto:' + TO + '?subject=' + encodeURIComponent('Please add me to your mailing list') + '&body=' + encodeURIComponent('Please add ' + f.email.value + ' to your mailing list.');
   });
 </script>
 <script data-goatcounter="https://sarahclinton.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
