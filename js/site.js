@@ -38,3 +38,21 @@
     if (ev.key === 'ArrowLeft') show(cur - 1);
   });
 })();
+
+// Commission cards: fade between a few example paintings
+(function () {
+  const sets = document.querySelectorAll('.offer-img.rotate');
+  const still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  sets.forEach((box, n) => {
+    const imgs = box.querySelectorAll('img');
+    imgs.forEach(im => im.loading = 'eager');
+    let i = 0;
+    imgs[0].classList.add('is-on');
+    if (still || imgs.length < 2) return;
+    setTimeout(() => setInterval(() => {
+      imgs[i].classList.remove('is-on');
+      i = (i + 1) % imgs.length;
+      imgs[i].classList.add('is-on');
+    }, 4500), n * 1500);
+  });
+})();
