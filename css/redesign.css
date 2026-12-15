@@ -5,13 +5,13 @@
 .btn{background:#2F4A4E}
 nav a[aria-current],nav a.active{color:var(--accent)}
 
-/* collage behind every page except home */
-body:not(.page-index){background:#F3EDE2}
-body:not(.page-index)::before{content:"";position:fixed;inset:0;z-index:-1;background:url(../images/collage-background.jpg) center/cover;opacity:.5;pointer-events:none}
+/* collage behind every page */
+body{background:#F3EDE2}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(../images/collage-background.jpg) center/cover;opacity:.5;pointer-events:none}
 header.site{position:relative;z-index:2;background:#F5EFE4}
 footer.site{position:relative;z-index:1;background:#F5EFE4}
 .page-head{background:none}
-body:not(.page-index) .nl-signup{position:relative;z-index:1;background:#F7F2E8;margin:8vh 6vw 0;padding:40px 44px;border-top:0;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.nl-signup{position:relative;z-index:1;background:#F7F2E8;margin:8vh 6vw 0;padding:40px 44px;border-top:0;box-shadow:0 1px 2px rgba(0,0,0,.08)}
 
 /* cream sheet that holds each page's text */
 .sheet{background:rgba(251,248,242,.96);max-width:1240px;margin:6vh auto;padding:2px 0 5vh;box-shadow:0 1px 3px rgba(0,0,0,.1),0 20px 40px -24px rgba(0,0,0,.35)}
@@ -24,7 +24,6 @@ body:not(.page-index) .nl-signup{position:relative;z-index:1;background:#F7F2E8;
 .page-portfolio .card-extra{position:absolute;left:22px;right:22px;bottom:20px;margin:0;font-size:11px}
 
 /* home: full-screen slideshow */
-.page-index{background:#F6F3EC}
 .show{position:relative;height:calc(100vh - 108px);min-height:460px}
 .slides{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .slides::-webkit-scrollbar{display:none}
@@ -36,3 +35,14 @@ body:not(.page-index) .nl-signup{position:relative;z-index:1;background:#F7F2E8;
 .show .prev{left:1.6vw}.show .next{right:1.6vw}
 .show button:focus-visible{outline:2px solid var(--accent)}
 @media (max-width:860px){.show{height:auto;min-height:0}.slide{padding:2vh 4vw 8vh;height:62vh}.show button{display:none}.show .cap{left:5vw}.show .count{right:5vw}}
+/* slideshow caption bar matches the painting's width; counter in a circle */
+.slide{padding:3vh 7vw 4vh}
+.slide .inner{display:flex;flex-direction:column;max-width:100%;box-shadow:0 18px 40px -18px rgba(0,0,0,.45)}
+.slide .inner img{max-height:calc(100vh - 108px - 7vh - 52px);box-shadow:none}
+.slide figcaption{background:rgba(251,248,242,.97);padding:12px 18px;font-family:var(--display);font-style:italic;font-size:19px;color:#221A16;line-height:1.3}
+.show .count{bottom:auto;top:calc(100% - 4vh - 62px);right:2vw;width:56px;height:56px;border-radius:50%;background:rgba(251,248,242,.95);display:flex;align-items:center;justify-content:center;padding:0;font-size:13px;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+@media (max-width:860px){.slide{padding:2vh 4vw 4vh}.slide .inner img{max-height:calc(62vh - 6vh - 50px)}.show .count{right:4vw;top:6px;bottom:auto;width:48px;height:48px}}
+.slide figcaption{font-family:"Homemade Apple",cursive;font-style:normal;font-size:20px;color:#55524e;padding:8px 18px 6px}
+/* painting titles in handwriting (gallery pages and lightbox) */
+.piece figcaption > i,#lb-cap > i{font-family:"Homemade Apple",cursive;font-style:normal;font-size:16px;line-height:1.5;color:#55524e;display:block;margin:10px 0 4px}
+#lb-cap > i{font-size:18px}
