@@ -7,10 +7,11 @@
 <meta name="description" content="Sarah Clinton is a Nashville-based painter whose work explores the emotional presence of a moment, from figures in motion to the changing atmosphere of a landscape. Working in painting and mixed media, she is drawn to the subtle gestures, familiar scenes, and fleeting experiences that connect us to one another.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=202612142305">
+<link rel="stylesheet" href="css/redesign.css?v=202612142305">
 </head>
-<body>
+<body class="page-index">
 <header class="site">
   <a class="wordmark" href="index.html"><img class="key" src="images/key.png" alt="" width="40" height="60"><span class="wm"><span class="nm">Sarah Clinton</span><span class="tg">painting the feeling of time and place</span></span></a>
   <button class="menu-btn" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')">Menu</button>
@@ -25,25 +26,10 @@
 </header>
 <main>
 
-<section class="hero">
-  <div class="hero-text">
-    <p class="eyebrow">Painter &middot; Nashville, Tennessee</p>
-    <h1>Sarah<br><em>Clinton</em></h1>
-    <p class="statement">Sarah Clinton is a Nashville-based painter whose work explores the emotional presence of a moment, from figures in motion to the changing atmosphere of a landscape. Working in painting and mixed media, she is drawn to the subtle gestures, familiar scenes, and fleeting experiences that connect us to one another.</p>
-    <div class="cta">
-      <a class="btn" href="portfolio.html">Portfolio</a>
-      <a class="link" href="commissions.html">Commissions</a>
-    </div>
-  </div>
-  <figure class="hero-art"><div class="frame"><img src="images/up-at-camp.jpg" alt="Up at Camp" width="1530" height="1124"></div>
-    <figcaption><i>Up at Camp</i></figcaption></figure>
-</section>
-<section class="collections">
-  <p class="eyebrow">In public collections</p>
-  <div class="coll-grid">
-    <a class="coll" href="portraits.html"><div class="frame"><img src="images/w-c5cbe7946c.jpg" alt="Portrait of Dean Alberto R. Gonzales" width="569" height="960" loading="lazy"></div><div><i>Dean Alberto R. Gonzales</i><small>Commissioned by Belmont University College of Law, 2026</small></div></a>
-    <a class="coll" href="still-life.html"><div class="frame"><img src="images/w-43c0cead42.jpg" alt="Entry Reflection" width="718" height="960" loading="lazy"></div><div><i>Entry Reflection</i><small>Executive Residence Collection, Tennessee State Museum, 2026</small></div></a>
-  </div>
+<section class="show" aria-label="Paintings">
+  <div class="slides" id="slides" tabindex="0"><figure class="slide" data-t="Up at Camp"><img src="images/up-at-camp.jpg" alt="Up at Camp"></figure><figure class="slide" data-t="Dusk Melody"><img src="images/dusk-melody.jpg" alt="Dusk Melody"></figure><figure class="slide" data-t="Entry Reflection"><img src="images/w-43c0cead42.jpg" alt="Entry Reflection"></figure><figure class="slide" data-t="Respite"><img src="images/respite.jpg" alt="Respite"></figure><figure class="slide" data-t="End of Day Optimism"><img src="images/w-95d1430299.jpg" alt="End of Day Optimism"></figure></div>
+  <button class="prev" aria-label="Previous painting">&larr;</button><button class="next" aria-label="Next painting">&rarr;</button>
+  <p class="cap" id="cap-t">Up at Camp</p><p class="count" id="cap-n">1 / 5</p>
 </section>
 </main>
 <section class="nl-signup">
@@ -60,7 +46,7 @@
   <div class="copy">&copy; 2026 by Sarah Clinton</div>
 </footer>
 
-<script src="js/site.js"></script>
+<script src="js/site.js?v=202612142305"></script>
 
 <script data-goatcounter="https://sarahclinton.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

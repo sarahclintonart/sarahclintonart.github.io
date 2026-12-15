@@ -1,0 +1,39 @@
+/* ===== Redesign, Dec 2026: Garamond, collage backgrounds, slideshow home ===== */
+:root{--display:"EB Garamond",Garamond,Georgia,serif;--body:"IBM Plex Sans",system-ui,sans-serif;--accent:#9C4A36;--ink:#2B2A28}
+.wordmark .nm{font-weight:600;font-size:28px}
+.wordmark .tg{font-family:var(--display);font-style:normal;font-size:18px;letter-spacing:.02em;color:var(--accent)}
+.btn{background:#2F4A4E}
+nav a[aria-current],nav a.active{color:var(--accent)}
+
+/* collage behind every page except home */
+body:not(.page-index){background:#F3EDE2}
+body:not(.page-index)::before{content:"";position:fixed;inset:0;z-index:-1;background:url(../images/collage-background.jpg) center/cover;opacity:.5;pointer-events:none}
+header.site{position:relative;z-index:2;background:#F5EFE4}
+footer.site{position:relative;z-index:1;background:#F5EFE4}
+.page-head{background:none}
+body:not(.page-index) .nl-signup{position:relative;z-index:1;background:#F7F2E8;margin:8vh 6vw 0;padding:40px 44px;border-top:0;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+
+/* cream sheet that holds each page's text */
+.sheet{background:rgba(251,248,242,.96);max-width:1240px;margin:6vh auto;padding:2px 0 5vh;box-shadow:0 1px 3px rgba(0,0,0,.1),0 20px 40px -24px rgba(0,0,0,.35)}
+@media (max-width:860px){.sheet{margin:4vh 4vw}}
+
+/* portfolio: equal cream label boxes under each painting */
+.page-portfolio .card .frame{margin-bottom:0}
+.page-portfolio .card h2{display:block;margin:0;padding:16px 22px 0;height:104px;background:rgba(251,248,242,.97);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.page-portfolio .card-wrap{position:relative}
+.page-portfolio .card-extra{position:absolute;left:22px;right:22px;bottom:20px;margin:0;font-size:11px}
+
+/* home: full-screen slideshow */
+.page-index{background:#F6F3EC}
+.page-index .nl-signup{display:none}
+.show{position:relative;height:calc(100vh - 108px);min-height:460px}
+.slides{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:3vh 7vw 7vh}
+.slide img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block;box-shadow:0 18px 40px -18px rgba(0,0,0,.45)}
+.show .cap{position:absolute;left:7vw;bottom:2.2vh;margin:0;font-family:var(--display);font-style:italic;font-size:19px;color:#221A16}
+.show .count{position:absolute;right:7vw;bottom:2.4vh;margin:0;font-size:13px;letter-spacing:.06em;color:#3a2f29}
+.show button{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border:0;border-radius:50%;background:rgba(246,243,236,.8);color:#221A16;font-size:22px;cursor:pointer}
+.show .prev{left:1.6vw}.show .next{right:1.6vw}
+.show button:focus-visible{outline:2px solid var(--accent)}
+@media (max-width:860px){.show{height:auto;min-height:0}.slide{padding:2vh 4vw 8vh;height:62vh}.show button{display:none}.show .cap{left:5vw}.show .count{right:5vw}}

@@ -7,8 +7,8 @@
 <meta name="description" content="How a portrait comes together, from the first words to the finished painting.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=20261206">
 <style>
   .story { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.4vw; padding: 2vh 6vw 6vh; align-items: start; }
   .step img { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
@@ -34,8 +34,9 @@
   @media (max-width: 1000px) { .story { grid-template-columns: repeat(2, 1fr); } .step:nth-child(even) { margin-top: 0; } }
   @media (max-width: 600px) { .story, .film { grid-template-columns: 1fr; } .film video { width: 100%; } }
 </style>
+<link rel="stylesheet" href="css/redesign.css?v=20261214">
 </head>
-<body>
+<body class="page-process">
 <header class="site">
   <a class="wordmark" href="index.html"><img class="key" src="images/key.png" alt="" width="40" height="60"><span class="wm"><span class="nm">Sarah Clinton</span><span class="tg">painting the feeling of time and place</span></span></a>
   <button class="menu-btn" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')">Menu</button>
@@ -48,7 +49,7 @@
     <a href="contact.html">Contact</a>
   </nav>
 </header>
-<main>
+<main><div class="sheet">
 <section class="page-head">
   <p class="eyebrow">Process</p>
   <h1>The making of a portrait</h1>
@@ -95,7 +96,7 @@
     </div>
   </div>
 </section>
-</main>
+</div></main>
 <section class="nl-signup">
   <div class="nl-text"><p class="eyebrow">Newsletter</p><h2>Studio notes, a few times a year</h2><p>New paintings, upcoming shows and a first look at available work.</p></div>
   <form class="nl-form" action="https://sarahclintonart.substack.com/subscribe" method="get" target="_blank" rel="noopener" data-goatcounter-click="newsletter-signup">
