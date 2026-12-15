@@ -25,7 +25,6 @@ body:not(.page-index) .nl-signup{position:relative;z-index:1;background:#F7F2E8;
 
 /* home: full-screen slideshow */
 .page-index{background:#F6F3EC}
-.page-index .nl-signup{display:none}
 .show{position:relative;height:calc(100vh - 108px);min-height:460px}
 .slides{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .slides::-webkit-scrollbar{display:none}
