@@ -65,3 +65,11 @@ var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches
 function rs(){clearInterval(timer);if(!rm)timer=setInterval(function(){if(!document.hidden)go(i+1);},6000);}
 document.querySelector('.show .prev').onclick=function(){go(i-1);rs();};document.querySelector('.show .next').onclick=function(){go(i+1);rs();};
 document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(i+1);rs();}if(e.key==='ArrowLeft'){go(i-1);rs();}});rs();})();
+
+// Size each slideshow painting to fill the space (scales up small images too)
+(function(){var sc=document.getElementById('slides');if(!sc)return;
+function fit(){[].forEach.call(sc.querySelectorAll('.slide'),function(s){var img=s.querySelector('img'),cap=s.querySelector('figcaption');if(!img||!img.naturalWidth)return;
+var cs=getComputedStyle(s),W=s.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),H=s.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-(cap?cap.offsetHeight:0);
+var k=Math.min(W/img.naturalWidth,H/img.naturalHeight);img.style.maxWidth='none';img.style.maxHeight='none';img.style.width=Math.floor(img.naturalWidth*k)+'px';img.style.height=Math.floor(img.naturalHeight*k)+'px';});}
+[].forEach.call(sc.querySelectorAll('img'),function(i){if(i.complete)fit();else i.addEventListener('load',fit);});
+window.addEventListener('resize',fit);fit();})();
